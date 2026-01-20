@@ -25,5 +25,4 @@ def evaluate(model_name: str, test_dataset, tokenizer=None, model=None, device=N
 
 
 if __name__ == "__main__":
-    # Example usage (requires creating a test_dataset before calling)
     print("This module contains evaluate(); call it from scripts with a prepared test dataset.")
